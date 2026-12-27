@@ -10,6 +10,7 @@ descriptor is dE = E(adduct) - E(fragment) - E(CH3S-).
 Usage:
     python compute_fragment_energies.py calibration          # 36 calibrants -> calibration_complete.tsv
     python compute_fragment_energies.py all_natural_products  # screened sites -> all_natural_products_energies.tsv
+    python compute_fragment_energies.py measured_set          # external measured set -> measured_set_energies.tsv
 
 Inputs (data/): calibration_primary_source_manifest.tsv, anpdb_annotations.tsv
 Environment: set XTB_EXE to the xtb executable (xtb 6.7.1). Requires numpy, pandas, rdkit, xtb.
@@ -88,11 +89,25 @@ def build_maps(which):
     if which == "calibration":
         inp = pd.read_csv(DATA / "calibration_primary_source_manifest.tsv", sep="\t")
         items = [(r.calibrant_id, r.canonical_smiles, r.family) for r in inp.itertuples()]
+    elif which == "measured_set":
+        # an external set of structures carrying a measured reactivity endpoint, used to
+        # test the descriptor against data it was not fitted on. Same fragmentation and the
+        # same xTB protocol as the screen, so the values are directly comparable.
+        inp = pd.read_csv(DATA / "sensitisation_measured_set.csv")
+        inp = inp[inp.smiles.notna()]
+        items = [(str(r.cas).split(";")[0].strip(), r.smiles, None)
+                 for r in inp.itertuples()]
     else:
         ann = pd.read_csv(DATA / "anpdb_annotations.tsv", sep="\t").set_index("molecule_id")
         items = [(i, ann.loc[i, "parent_smiles"], None) for i in ann.index if i != "Mol_00042"]
     for mid, smi, expected in items:
-        m = Chem.MolFromSmiles(smi); seen = set(); quinone = set()
+        m = Chem.MolFromSmiles(smi) if isinstance(smi, str) else None
+        if m is None:
+            # a record without a single parsable structure, for instance a natural
+            # extract recorded as a mixture; counted as a failure, not silently dropped
+            fails.append(dict(record_id=mid, core="", reason="structure did not parse"))
+            continue
+        seen = set(); quinone = set()
         flavonol = {a for fh in m.GetSubstructMatches(FLAVONOL) for a in fh}
         if not expected:
             for patt in QUINONE:

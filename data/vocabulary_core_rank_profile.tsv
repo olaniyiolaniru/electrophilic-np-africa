@@ -1,0 +1,9 @@
+collection	frequency_band	environments	shared_environments	shared_percent	sites
+natural products	rank 1 to 100	100	87	87.0	79157
+natural products	rank 101 to 1,000	900	667	74.11	64782
+natural products	rank 1,001 to 10,000	9000	2103	23.37	50635
+natural products	rank 10,001 and beyond	8821	675	7.65	9259
+bioactive synthetic	rank 1 to 100	100	81	81.0	24363
+bioactive synthetic	rank 101 to 1,000	900	476	52.89	21681
+bioactive synthetic	rank 1,001 to 10,000	9000	2541	28.23	21662
+bioactive synthetic	rank 10,001 and beyond	1607	434	27.01	1607

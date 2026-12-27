@@ -1,0 +1,129 @@
+name,cas,smiles,domain,dpra_call,cys_depl,lys_depl
+Methyldibromo glutaronitrile,35691-65-7,BrCC(Br)(CCC#N)C#N,Michael Acceptor (3),1,100.0,28.6
+2-Mercaptobenzothiazole,149-30-4,S=C1Nc2ccccc2S1,Acyl Transfer,1,97.5,0.0
+Cinnamic aldehyde,104-55-2,O=C/C=C/c1ccccc1,Michael Acceptor (1),1,70.6,43.3
+Tetramethylthiuramdisulfide,137-26-8,CN(C)C(=S)SSC(=S)N(C)C,SN2-reaction at the S-atom proposed,1,99.5,6.9
+Salicylic acid,69-72-7,OC(=O)c1ccccc1O,none,1,3.5,21.1
+Lactic acid,50-21-5,CC(O)C(O)=O,none,0,0.0,0.831946755407655
+Sodium lauryl sulfate,151-21-3,[Na+].CCCCCCCCCCCCO[S]([O-])(=O)=O,none,0,0.0,0.0
+Phenyl benzoate,93-99-2,O=C(Oc1ccccc1)c2ccccc2,Acyl Transfer,1,36.8,19.6
+Lauryl gallate,1166-52-5,CCCCCCCCCCCCOC(=O)c1cc(O)c(O)c(O)c1,Michael Acceptor (3),1,90.878604963112,8.65224625623959
+Diphenylcyclopropenone,886-38-4,O=C1C(=C1c2ccccc2)c3ccccc3,Acyl Transfer,1,98.83081155433287,0.0
+"2,4-Dinitrochlorobenzen DNCB",97-00-7,[O-][N+](=O)c1ccc(Cl)c(c1)[N+]([O-])=O,SNAr (electrophile),1,100.0,14.6692861820563
+Dimethyl fumarate,624-49-7,COC(=O)\C=C\C(=O)OC,Michael Acceptor,1,100.0,42.9
+Glutaraldehyde (act. 50%),111-30-8,O=CCCCC=O,Schiff base,1,30.2,85.4132002218525
+"1,4-Dihydroquinone",123-31-9,Oc1ccc(O)cc1,Michael Acceptor (3),1,83.3,51.1
+"1,4-Phenylenediamine",106-50-3,Nc1ccc(N)cc1,Michael Acceptor (4),1,93.0,23.5
+Benzoyl peroxide,94-36-0,O=C(OOC(=O)c1ccccc1)c2ccccc2,Acyl Transfer,1,100.0,81.3
+Propyl gallate,121-79-9,CCCOC(=O)c1cc(O)c(O)c(O)c1,Michael Acceptor (pro),1,59.94677312042581,26.6
+2-aminophenol,95-55-6,Nc1ccccc1O,Michael Acceptor (4),1,96.2,18.1
+"2-Nitro-1,4-phenylenediamine",5307-14-2,Nc1ccc(N)c(c1)[N+]([O-])=O,Michael Acceptor (4),1,93.3,0.0
+Formaldehyde (act. 37%),50-00-0,C=O,Schiff base,1,60.412508316699935,11.2
+Iodopropynyl butylcarbamate,55406-53-6,CCCCNC(=O)OCC#CI,Acyl transfer**,1,99.7,0.0
+Methyl heptine carbonate,111-12-6,CCCCCC#CC(=O)OC,Michael Acceptor,1,97.2,0.0
+Thioglycerol,96-27-5,OCC(O)CS,none/SN2*,1,27.3,28.4
+Toluene diamine sulphate,615-50-9,Cc1cc(N)ccc1N.O[S](O)(=O)=O,Michael Acceptor/none*,1,78.4,15.0
+Isoeugenol,97-54-1,COc1cc(\C=C\C)ccc1O,Michael Acceptor (4),1,89.3,10.7
+Glyoxal (act. 40%),107-22-2,O=CC=O,Schiff base,1,56.5,67.8
+2-Hydroxyethyl acrylate,818-61-1,OCCOC(=O)C=C,Michael Acceptor (1),1,92.64099037138926,88.8670595939751
+Methylisothiazolinone,2682-20-4,[H+].[Cl-].CN1SC=CC1=O,SN2-reaction at the S-atom proposed,1,97.9,0.0
+3-Dimethylaminopropylamine,109-55-7,CN(C)CCCN,Schiff base,0,10.178817056396142,0.0
+Ethylene diamine,107-15-3,NCCN,Schiff base,0,3.4,0.0
+"1,2-Benzisothiazolin-3-one",2634-33-5,O=C1NSc2ccccc12,SN2-reaction at the S-atom proposed,1,97.6525821596244,9.7
+Resorcinol,108-46-3,Oc1cccc(O)c1,"Michael Acceptor (4, 5)",0,1.6,0.0
+Diethyl maleate,141-05-9,CCOC(=O)\C=C/C(=O)OCC,Michael Acceptor (1),1,100.0,85.5241264559068
+Chlorpromazine,50-53-3,CN(C)CCCN1c2ccccc2Sc3ccc(Cl)cc13,Schiff base/none*,na,-19.6,0.0
+Coumarin,91-64-5,O=C1Oc2ccccc2C=C1,Michael Acceptor (1),0,1.0,0.0
+Farnesol,4602-84-0,CC(C)=CCC\C(C)=C\CC\C(C)=C\CO,Michael Acceptor,0,7.3,0.0
+Metol,55-55-0,CNc1ccc(O)cc1.CNc2ccc(O)cc2.O[S](O)(=O)=O,Michael Acceptor (4),1,100.0,44.7
+Amyl cinnamic aldehyde,122-40-7,CCCCC/C(C=O)=C/c1ccccc1,Michael Acceptor (2),0,0.603621730382294,3.88241819190239
+Hexyl cinnamic aldehyde,101-86-0,CCCCCC\C(C=O)=C/c1ccccc1,Michael Acceptor (2),0,0.0,0.0
+Citral,5392-40-5,CC(C)=CCC\C(C)=C\C=O,Schiff base,1,85.7142857142857,16.916250693289
+Eugenol,97-53-0,COc1cc(CC=C)ccc1O,Michael Acceptor (4),1,9.2,19.2
+Abietic acid,514-10-3,CC(C)C1=CC2=CC[C@@H]3[C@](C)(CCC[C@@]3(C)C(O)=O)[C@H]2CC1,none,1,99.9,16.3
+Lillial,80-54-6,CC(Cc1ccc(cc1)C(C)(C)C)C=O,Schiff base,1,14.0174379610999,0.721020521353301
+Cinnamic alcohol,104-54-1,OC\C=C/c1ccccc1,Michael Acceptor (2),1,0.0,15.1
+Benzocaine,94-09-7,CCOC(=O)c1ccc(N)cc1,none,1,29.2,0.0
+Imidazolidinyl urea,39236-46-9,OCN1C(NC(=O)NCNC(=O)NC2N(CO)C(=O)NC2=O)C(=O)NC1=O,Acyl Transfer,1,52.3,1.3
+Geraniol,106-24-1,CC(C)=CCC\C(C)=C\CO,Schiff base,0,0.0,10.0
+Ethyleneglycol dimethacrylate,97-90-5,CC(=C)C(=O)OCCOC(=O)C(C)=C,Michael Acceptor (1),1,87.2764786795048,12.37721021611
+Linalool,78-70-6,CC(C)=CCCC(C)(O)C=C,none,0,0.0,7.9
+Penicillin G,61-33-6,CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(O)=O,Acyl Transfer,1,14.3,0.0
+Butyl glycidyl ether,2426-08-6,CCCCOCC1CO1,SN2,1,67.3,11.5
+Hydroxycitronellal,107-75-5,CC(CCCC(C)(C)O)CC=O,Schiff base,1,17.537826685006873,6.54878847413229
+Pyridine,110-86-1,c1ccncc1,none,0,1.5,0.0
+Amylcinnamyl alcohol,101-85-9,CCCCC\C(CO)=C/c1ccccc1,Michael Acceptor/none*,0,5.0,0.0
+Aniline,62-53-3,Nc1ccccc1,none,0,0.0,9.7
+Carvone,6485-40-1,CC(=C)[C@@H]1CC=C(C)C(=O)C1,Michael Acceptor,1,25.1,0.6
+Ethyl acrylate,140-88-5,CCOC(=O)C=C,Michael Acceptor (1),1,96.4,93.7
+Hexyl salicylate,6259-76-3,CCCCCCOC(=O)c1ccccc1O,none,0,3.9,1.4
+Kanamycin sulfate,70560-51-9,NCC1OC(OC2C(N)CC(N)C(OC3OC(CO)C(O)C(N)C3O)C2O)C(O)C(O)C1O,none,1,5.4,8.1
+Methylmethacrylate,80-62-6,COC(=O)C(C)=C,Michael Acceptor,1,36.7,10.0
+Neomycin sulphate,1405-10-3,NC[C@H]1O[C@H](O[C@@H]2[C@@H](N)C[C@@H](N)[C@H](O)[C@H]2O[C@@H]3O[C@H](CO)[C@@H](OC4O[C@@H](CN)[C@@H](O)[C@H](O)[C@H]4N)[C@H]3O)[C@H](N)[C@@H](O)[C@@H]1O.O[S](O)(=O)=O,Schiff base/none*,na,-66.3,3.1
+Benzalkonium chloride,8001-54-5,[Cl-].CCCCCCCCCCCCCC[N+](C)(C)Cc1ccccc1,none,0,2.8,0.0
+1-Butanol,71-36-3,CCCCO,none,0,0.0,1.22018857459789
+Dextran,3371-50-4,OCC1OC(OCC2OC(OCC(O)C(O)C(O)C(O)C=O)C(O)C(O)C2O)C(O)C(O)C1O,none,not testable,,
+Diethyl phthalate,84-66-2,CCOC(=O)c1ccccc1C(=O)OCC,none,0,0.7565337001375485,0.0
+Glycerol/Glycerin,56-81-5,OCC(O)CO,none,0,0.0,2.09561231172233
+Isopropanol,67-63-0,CC(C)O,none,0,0.0,0.5
+Methyl salicylate,119-36-8,COC(=O)c1ccccc1O,none,0,0.335345405767941,1.60843039378813
+Octanoic acid,124-07-2,CCCCCCCC(O)=O,none,0,0.0,0.916830386378521
+Propylene glycol,57-55-6,CC(O)CO,none,0,0.0,0.6
+Propyl paraben,94-13-3,CCCOC(=O)c1ccc(O)cc1,none,0,8.2,0.0
+Tween 80,9005-65-6,CCCCCCCC/C=C/CCCCCCCC(=O)OCCOCC(OCCO)C1OC(CC1OCCO)OCCO,none,1,49.1,12.9
+Vanillin,121-33-5,COc1cc(C=O)ccc1O,none,0,3.2,0.0
+Anethole,104-46-1,COc1ccc(\C=C\C)cc1,Michael Acceptor (4),0,0.0,9.6
+4-Aminobenzoic acid,150-13-0,Nc1ccc(cc1)C(O)=O,none,0,10.7,0.4
+Anisyl alcohol,105-13-5,COc1ccccc1CO,none,1,35.5,100.0
+Benzyl benzoate,120-51-4,O=C(OCc1ccccc1)c2ccccc2,SN2,0,0.2,3.0
+Benzyl salicylate,118-58-1,Oc1ccccc1C(=O)OCc2ccccc2,SN2,0,3.8,1.5
+Citronellol,106-22-9,C[C@@H](CCO)CCC=C(C)C,none,1,14.4,0.0
+Diethanolamine,111-42-2,OCCNCCO,none,0,5.9,2.2
+Hydrocortisone,50-23-7,C[C@]12CCC(=O)C=C1CC[C@H]3[C@@H]4CC[C@](O)(C(=O)CO)[C@@]4(C)C[C@H](O)[C@H]23,Schiff base/none*,1,39.1,82.9
+(R)-(+)-Limonene,5989-27-5,CC(=C)[C@@H]1CCC(=CC1)C,none,0,4.9,1.3
+Pentachlorophenol,87-86-5,Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,SNAr (and/or possibly other mechanism),1,0.0,14.5
+Phenoxyethanol,122-99-6,OCCOc1ccccc1,none,1,11.4,25.4
+Triethanolamine,102-71-6,OCCN(CCO)CCO,none,0,0.0,3.1
+Diethyl toluamide,134-62-3,CCN(CC)C(=O)c1cccc(C)c1,none,0,6.7,0.6
+Phenol,108-95-2,Oc1ccccc1,none,1,15.4,0.0
+Tocopherol,59-02-9,CC(C)CCC[C@@H](C)CCC[C@@H](C)CCC[C@]1(C)CCc2c(C)c(O)c(C)c(C)c2O1,none,0,0.0,7.1
+Xylene,1330-20-7,Cc1cccc(C)c1,none,0,9.7,0.0
+DMSO,67-68-5,C[S](C)=O,none,0,0.4,1.2
+Benzaldehyde,100-52-7,O=Cc1ccccc1,Schiff base,0,7.2,0.0
+Isopropyl myristate,110-27-0,CCCCCCCCCCCCCC(=O)OC(C)C,none,0,0.8,0.0
+Tetrachlorosalicylanilide,1154-59-2,Oc1c(Cl)cc(Cl)cc1C(=O)Nc2ccc(Cl)c(Cl)c2,Acyl Transfer,1,36.8,9.0
+Bisphenol A-diglycidyl ether,1675-54-3,CC(C)(c1ccc(OCC2CO2)cc1)c3ccc(OCC4CO4)cc3,SN2,1,42.5,1.1
+Glyceryl monothioglycolate,30618-84-9,OCC(O)COC(=O)CS,none/SN2*,1,0.6,18.6
+"5-Methyl-2,3-hexanedione",13706-86-0,CC(C)CC(=O)C(C)=O,Schiff base,1,25.790921595598345,7.53110674525213
+Lyral,31906-04-4,CC(C)(O)CCCC1=CCC(CC1)C=O,Schiff base,1,39.4,3.4
+Hexane,110-54-3,CCCCCC,none,0,0.0,0.0
+Allyl phenoxyacetate,7493-74-5,C=CCOC(=O)COc1ccccc1,SN2,0,0.61,4.08
+p-t-Butyl-dihydrocinnamaldehyde (Bourgenol),18127-01-0,CC(C)(C)c1ccc(CCC=O)cc1,Schiff base,1,17.65,0.97
+Cinnamyl nitrile,1885-38-7,N#C/C=C/c1ccccc1,Michael Acceptor/none*,0,4.04,0.0
+Dibenzyl ether,103-50-4,C(OCc1ccccc1)c2ccccc2,none,0,11.38,0.0
+2-Hexylidene cyclopentanone,17373-89-6,CCCCCC=C1CCCC1=O,Michael Acceptor,na,,
+Isocyclocitral,1335-66-6,CC1CC(=CC(C)C1C=O)C.CC2C=C(C)CC(C=O)C2C,Schiff base,1,15.92,42.36
+Isocyclogeraniol,68527-77-5,CC1CC(=CC(C)C1CO)C,none,0,4.04,0.0
+Jasmine Absolute (Grandiflorum),8022-96-6; 8024-43-9; 90045-94-6; 84776-64-7,na,na,1,16.97,
+Jasmine Absolute (Sambac),91770-14-8,na,na,0,1.36,0.65
+"β, β 3-Trimethyl benzenepropanol",103694-68-4,Cc1cccc(CC(C)(C)CO)c1,none,0,0.14,1.43
+Menthadiene-7-methyl formate,68683-20-5,CC(C)C1=CCC(=CC1)CCOC=O,none,1,8.76,8.25
+4-Methoxy-α-methyl benzenpropanal,5462-06-6,COc1ccc(CC(C)C=O)cc1,Schiff base,0,8.96,0.0
+"α-Methyl-1,3-benzodioxole- 5-propionaldehyde",1205-17-0,CC(Cc1ccc2OCOc2c1)C=O,Schiff base,1,44.85,3.74
+"6-Methyl-3,5-heptadien-2-one",1604-28-0,CC(C)=C/C=C/C(C)=O,Michael Acceptor,1,21.52,3.09
+α-iso-Methylionone,127-51-5,CC(=O)C(\C)=C/C1C(=CCCC1(C)C)C,Michael Acceptor,0,5.38,0.41
+OTNE,54464-57-2,CC1CC2=C(CC1(C)C(C)=O)C(C)(C)CCC2,none/SN2*,1,84.84,0.02
+Oakmoss,90028-68-5,na,na,1,100.0,47.2
+Treemoss,90028-67-4,na,na,1,100.0,20.94
+Tea Leaf Absolute,84650-60-2,na,na,1,100.0,59.57
+Ylang Ylang,8006-81-3; 68606-83-7;83863-30-3,na,na,0,10.95,0.0
+Benzyl Alcohol,100-51-6,OCc1ccccc1,none,0,0.0,0.0
+Benzyl Cinnamate,103-41-3,O=C(OCc1ccccc1)/C=C/c2ccccc2,Michael Acceptor***,0,2.18,3.24
+trans-2-Hexenal,6728-26-3,CCC/C=C/C=O,Michael Acceptor (1),1,97.9,3.6
+p-Isobutyl-α-methyl hydrocinnamaldehdye,6658-48-6,CC(C)Cc1ccc(CC(C)C=O)cc1,Schiff base,0,2.73,0.0
+"p-Mentha-1,8-dien-7-al",2111-75-3,CC(=C)C1CCC(=CC1)C=O,Michael Acceptor (1),1,31.86959414504325,13.799999999999997
+α-Methyl cinnamic aldehyde,101-39-3,C/C(C=O)=C/c1ccccc1,Michael Acceptor (1),1,10.4,28.8
+Methyl 2-nonynoate (Methyl octine carbonate),111-80-8,CCCCCCC#CC(=O)OC,Michael Acceptor (1),1,100.0,3.2
+2-Methoxy-4-methylphenol,93-51-6,COc1cc(C)ccc1O,Michael Acceptor (3),0,0.0,11.5
+Phenylacetaldehyde,122-78-1,O=CCc1ccccc1,Schiff base,1,60.6975184439973,22.6289517470882
+3-Propylidenephthalide,17369-59-4,CC/C=C/1OC(=O)c2ccccc12,Acyl Transfer,1,14.3,30.6

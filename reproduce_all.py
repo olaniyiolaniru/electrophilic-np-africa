@@ -1,11 +1,32 @@
-"""Reproduce every tabular analysis in the article with one command, then check the result
-against the deposited tables.
+"""Reproduce the offline tabular analysis with one command, then check the result against the
+deposited tables.
 
 Each stage writes its outputs to out/ under the same file name the corresponding table carries
 in data/, so the check is a field-by-field comparison of a fresh run against the deposit: same
 columns in the same order, identical text, and numerical agreement to within floating-point
-tolerance. Energy recomputation from structures is not part of this run; it needs xTB and is
-driven by compute_fragment_energies.py.
+tolerance.
+
+What this driver does not cover, and why:
+
+  * Energy recomputation from structures. It needs xTB and is driven by
+    compute_fragment_energies.py. The deposited energies are the input here, not an output.
+  * Every table derived from the two whole collections: the motif prevalences, coverage,
+    fragment accumulation, vocabulary overlap and concentration, the radius sweep, the
+    size-normalised density and the motif-enrichment intervals. These need the COCONUT release
+    and the ChEMBL release, which are too large to deposit. They are rebuilt by
+    coconut_extension.py, vocabulary_comparison.py, vocabulary_depth_control.py,
+    size_normalised_density.py and motif_enrichment_intervals.py from those releases, each
+    identified by name, by SHA-256 and by a record-identifier manifest in
+    out/comparison_arm_provenance.tsv.
+  * The transfer benchmark of sensitisation_benchmark.py, which needs the published measured
+    set and the energies computed for it.
+
+  * The approach-coordinate scans of barrier_probe.py and the alternative-method recomputation
+    of method_sensitivity.py, both of which need xTB.
+
+The closing report names the tables compared rather than claiming the whole analysis, and
+out/reproduction_coverage.tsv records the stages run and the tables checked, so the counts
+quoted elsewhere can be read from a deposited table.
 
 Run:  python reproduce_all.py
 Requires: numpy, pandas, scipy, rdkit
@@ -27,6 +48,11 @@ STAGES = [
     ("reactivity_checks.py", "held-out ester test and thiol-surrogate sensitivity"),
     ("validation_metrics.py", "cross-validation optimism, external metrics, held-out error by leverage"),
     ("validate_annotations.py", "annotation sample against independent structure records"),
+    ("normalise_taxonomy.py", "family and species counts after synonym normalisation"),
+    ("standardise_compound_names.py", "accepted compound names beside the source spellings"),
+    ("source_provenance_flags.py", "released records whose recorded source is not credible"),
+    ("release_resolution.py", "what the released set resolves, and the measurement panel it implies"),
+    ("core_null_model.py", "shared core and collection-specific tails against null models"),
 ]
 
 
@@ -85,7 +111,20 @@ def main():
     if mismatched:
         print("Tables that differ:", ", ".join(mismatched))
         return 1
-    print("Every deposited table was reproduced from the deposited inputs.")
+    coverage = [dict(item="stage", name=script, description=what)
+                for script, what in STAGES]
+    coverage += [dict(item="table compared", name=name, description=note)
+                 for name, _ok, note in rows]
+    coverage.append(dict(item="total", name=f"{len(STAGES)} stages, {len(rows)} tables",
+                         description="stages re-executed and deposited tables compared "
+                                     "field by field by this driver"))
+    pd.DataFrame(coverage).to_csv(OUT / "reproduction_coverage.tsv", sep="\t", index=False)
+    print(f"The {len(rows)} tables listed above were reproduced from the deposited inputs by "
+          f"the {len(STAGES)} stages of this driver, as recorded in out/reproduction_coverage.tsv.")
+    print("Not covered here, for the reasons in this script's header: the quantum energies, "
+          "the tables derived from the COCONUT and ChEMBL releases, and the transfer "
+          "benchmark. Those are rebuilt by their own scripts from the arms named in "
+          "out/comparison_arm_provenance.tsv.")
     return 0
 
 

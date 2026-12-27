@@ -1,0 +1,21 @@
+representative	source_species	source_family	family	parent_mass	environment	environment_heavy_atoms	dE_kcal	predicted_log10_kGSH	interval_low	interval_high	structures_represented	other_structures	environment_in_calibration
+pinocarvone	Artemisia herba || Artemisia herba-alba || Cyperus rotundus || Teucrium polium subsp. polium	Asteraceae-Compositae || Cyperaceae || Labiatae	enone	150.2	C=C1C(=O)CC2CC1C2	9	-16.837	2.403	1.03	3.777	1	0	no
+aikupikoxide D	Diacarnus erythraenus	Podospongiidae	enone	370.5	C=C(CC)C(=O)CC	8	-16.67	2.332	0.963	3.7	1	0	no
+1,3-dioxo-7alpha,11betaH-2,3-secogermacra-4E,10(14)-dien-12,6alpha-olide	Pyrethrum santolinoides	Asteraceae-Compositae	enone	264.3	C=C(CC)C(C)=O	7	-16.514	2.264	0.901	3.628	1	0	no
+6-cis-amentadione-1'-methyl ether	Cystoseira usneoides	Sargassaceae-Fucaceae	enone	456.6	CC(C)C(=O)/C=C/C(C)(C)O	11	-15.342	1.759	0.422	3.095	4	3	no
+7‐(4′′‐hydroxy‐3′′‐methoxyphenyl)‐1‐phenylhept‐4‐en‐3‐one)	Alpinia officinarum	Zingiberaceae	enone	310.4	CC/C=C/C(=O)CC	8	-14.625	1.449	0.122	2.776	3	2	no
+2-octen-4-one	Commiphora quadricincta	Burseraceae	enone	126.2	C/C=C/C(=O)CC	7	-12.812	0.666	-0.663	1.996	2	1	no
+8beta-(2,3-dihydroxy-2-methylpropyloxy)-11,13-dihydroartecanin	Otanthus maritimus || Pentzia albida	Asteraceae-Compositae	enone	268.4	C=CC(=O)/C(C)=C/CC	9	-12.517	0.539	-0.794	1.872	1	0	no
+heptadeca-1,8-diene-4,6-diyne-3-ol-10-one	Eryngium triquetrum	Umbelliferae	enone	258.4	C#C/C=C/C(=O)CC	8	-11.974	0.305	-1.038	1.647	1	0	no
+9-oxo-10E,12Z-octadecadienoic acid	Syagrus romanzoffiana	Arecaceae	enone	294.4	C=C/C=C/C(=O)CC	8	-11.607	0.146	-1.204	1.497	1	0	no
+diversin	Ferula ferulago	Apiaceae	enone	312.4	C=CC(=O)/C=C(\C)CC	9	-11.564	0.128	-1.224	1.479	1	0	no
+fusaristatin A	Fusarium tricinctum	Nectriaceae	enone	658.9	C=C(C)/C=C/C(=O)C(C)C	10	-11.392	0.054	-1.302	1.41	1	0	no
+(E)-ocimenone	Tagetes minuta	Asteraceae-Compositae	enone	150.2	C=CC(=O)C=C(C)C	8	-10.96	-0.133	-1.501	1.235	3	2	no
+(E)-methyl-3-(5-butyl-1-hydroxy-2,3-dimethyl-4-oxocyclopent-2-enyl)acrylate	Sarcophyton ehrenbergi	Alcyoniidae	enone	266.3	CC1=C(C)C(C)(O)C(C)C1=O	11	-10.884	-0.166	-1.536	1.205	1	0	no
+5alpha-(2- hydroxyethyl)-4alpha-hydroxymethyl-3-methylcyclopent-2-en-1- one	Teucrium polium	Labiatae	enone	170.2	CC1=CC(=O)[C@H](C)[C@@H]1C	9	-10.233	-0.446	-1.84	0.947	3	2	no
+3,5-octadien-2-one	Brassica oleracea	Brassicaceae	enone	124.2	C=C/C=C/C(C)=O	7	-10.089	-0.509	-1.907	0.89	2	1	no
+cis-ocimenone	Artemisia herba-alba || Tagetes minuta	Asteraceae-Compositae	enone	150.2	C=CC(=O)/C=C(/C)C=C	9	-9.997	-0.548	-1.951	0.854	1	0	no
+(E)-ocimenone	Tagetes minuta	Asteraceae-Compositae	enone	150.2	C=CC(=O)/C=C(\C)C=C	9	-9.862	-0.607	-2.015	0.801	1	0	no
+cystomexicone B	Cystoseira usneoides	Sargassaceae-Fucaceae	enone	358.5	CCC(=O)/C=C(\C)CC	9	-9.109	-0.932	-2.373	0.51	6	5	no
+ar-tumerone	Curcuma longa	Zingiberaceae	enone	216.3	CCC(=O)C=C(C)C	8	-9.02	-0.97	-2.416	0.476	8	7	no
+cystomexicone A	Cystoseira usneoides	Sargassaceae-Fucaceae	enone	358.5	CCC(=O)/C=C(/C)CC	9	-8.893	-1.025	-2.477	0.427	6	5	no

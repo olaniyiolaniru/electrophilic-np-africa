@@ -1,0 +1,5 @@
+quantity	observed	null_model	null_mean	null_sd	null_minimum	null_maximum	observed_over_null	draws_at_or_below_observed	draws_at_or_above_observed
+Jaccard index of the two vocabularies	0.1313	both arms drawn from one pooled environment-frequency distribution, 200 draws	0.4805	0.0024	0.4745	0.4861	0.273	0.0	
+shared environments	3532.0	both arms drawn from one pooled environment-frequency distribution, 200 draws	10374.9	48.1	10256.0	10522.0	0.34	0.0	
+natural-product sites in the shared core, per cent	68.99	3532 environments drawn at random from the collection's 18821 without regard to frequency, 2000 draws	18.72	2.89	12.75	29.11	3.69		0.0
+synthetic sites in the shared core, per cent	59.61	3532 environments drawn at random from the collection's 11607 without regard to frequency, 2000 draws	30.41	2.73	23.15	39.66	1.96		0.0
