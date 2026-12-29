@@ -1,0 +1,20 @@
+job	smiles	charge	natoms	conformer_seed	gfn2_hartree	dft_hartree	method
+00d6f0ae24278a9948d5	CC=CC(C)=O	0	14	43	-18.819621444416	-270.49481642346	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+0d656c5afdf7bb933f72	O=C1C=CCC1	0	12	43	-17.808503584846	-269.28968955417	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+0f191e4774219f74e0f9	CSC1CCC([O-])=C1C	-1	20	42	-28.20178565203	-746.82194373653	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+21425dab90cfff9eebbe	CC=C(C)C(C)=O	0	17	43	-21.986669493975	-309.80050622547	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+3bda2e2ae9b42c2200b1	CC1=CCCC1=O	0	15	44	-20.979879494583	-308.60203081142	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+3eb44419e738c29363c3	CSC(C)C=C(C)[O-]	-1	19	42	-26.042331738291	-708.72139359763	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+4364ec585e7a5174251d	CC=CC(=O)CC	0	17	44	-21.982876630726	-309.79967607815	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+63873bf3cc344f2bc202	C[S-]	-1	5	43	-7.201831482797	-438.21555991127	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+7154099b643037c3bce6	C=CC(=O)CC	0	14	43	-18.80780526102	-270.48609858098	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+72a186dd058b1f78c638	CC(=O)C=C(C)C	0	17	42	-21.991212815912	-309.8031074196	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+7786efdb1acf69367da0	CSC1C=C([O-])CC1	-1	17	44	-25.034722450808	-707.51324857586	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+84cd81f09f452b4841d5	CCC(C=C(C)[O-])SC	-1	22	44	-29.207456297564	-748.0260384195	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+8cd4a9867e293a1cd69c	CCC([O-])=CCSC	-1	19	44	-26.038463698826	-708.71177616045	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+8f509d81a97360d9fc94	CCC=CC(C)=O	0	17	42	-21.98302917282	-309.79960940668	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+9f3856dad6235a978c07	CSC1(C)C=C([O-])CC1	-1	20	43	-28.201804703879	-746.82047830537	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+bf41a185a2d9b65311dd	CSC(C)(C)C=C(C)[O-]	-1	22	43	-29.206282483026	-748.01999084016	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+cbd554d6d17827bc7eb7	CCC([O-])=CC(C)SC	-1	22	43	-29.205125834274	-748.02004359286	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+dc6b5343b2e5bf3a8865	CSC(C)C(C)=C(C)[O-]	-1	22	44	-29.20732570909	-748.02050465373	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry
+de09b53ec6d56b4fbe20	CC1=CC(=O)CC1	0	15	42	-20.984216632086	-308.60599128472	wB97X-D/6-31+G** PBF(water) single point on the GFN2-xTB geometry

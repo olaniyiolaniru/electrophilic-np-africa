@@ -1,0 +1,14 @@
+compound	cas	cysteine_depletion_percent	reaction_family	stratum	dE_kcal	alpha_count	beta_count	cyclic	count_prediction
+Cinnamic aldehyde	104-55-2	70.6	enal	shared core	-19.472	0	1	0	1.1235308091062346
+Dimethyl fumarate	624-49-7	100.0	ester	shared core	-29.246	0	1	0	-0.6048428884623536
+Diethyl maleate	141-05-9	100.0	ester	tail	-29.841	0	1	0	-0.6048428884623536
+Amyl cinnamic aldehyde	122-40-7	0.603621730382294	enal	tail	-22.558	1	1	0	-0.00503096955758231
+Hexyl cinnamic aldehyde	101-86-0	0.0	enal	tail	-20.099	1	1	0	-0.00503096955758231
+Citral	5392-40-5	85.7142857142857	enal	shared core	-11.435	0	2	0	-0.5370955644683182
+Carvone	6485-40-1	25.1	enone	shared core	-12.466	1	1	1	-0.5166102995963286
+Hydrocortisone	50-23-7	39.1	enone	shared core	-7.074	0	2	1	-0.908315848952832
+6-Methyl-3,5-heptadien-2-one	1604-28-0	21.52	enone	shared core	-10.089	0	1	0	1.229215881785175
+α-iso-Methylionone	127-51-5	5.38	enone	tail	-11.098	1	1	0	-0.29082224706712534
+Benzyl Cinnamate	103-41-3	2.18	ester	shared core	-12.021	0	1	0	-0.6048428884623536
+p-Mentha-1,8-dien-7-al	2111-75-3	31.86959414504325	enal	shared core	-19.693	1	1	0	-0.00503096955758231
+α-Methyl cinnamic aldehyde	101-39-3	10.4	enal	tail	-18.757	1	1	0	-0.00503096955758231

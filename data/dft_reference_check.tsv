@@ -1,0 +1,13 @@
+quantity	value	note
+distinct enone environments compared	9	
+calibrants they stand for	14	
+GFN2 range, kcal/mol	-18.09 to -8.31	
+wB97X-D range, kcal/mol	-6.91 to 0.67	
+mean signed difference, kcal/mol	9.14	density functional minus semiempirical
+mean absolute difference, kcal/mol	9.14	
+pearson r between the two levels	0.795	
+p value, pearson	1.05e-02	
+spearman rho between the two levels	0.817	
+p value, spearman	7.22e-03	
+calibration r2 on GFN2-xTB	0.834	slope -0.4316 log units per kcal/mol
+calibration r2 on wB97X-D	0.561	slope -0.4092 log units per kcal/mol

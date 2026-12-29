@@ -1,0 +1,7 @@
+quantity	observed	null_mean	null_sd	null_min	null_max	draws	note
+pooled vocabulary	26896.0					200	distinct environments in the union of the two arms
+natural-product vocabulary held fixed at	18821.0					200	
+synthetic vocabulary held fixed at	11607.0					200	
+shared environments	3532.0	9599.775	35.04475781413329	9506.0	9703.0	200	environments common to two size-matched frequency-weighted draws
+jaccard index	0.1313	0.4609063287394356	0.0024582815267086364	0.4543542682343944	0.46817852834740653	200	unequal vocabulary sizes alone do not produce the observed index
+draws at or below the observed jaccard index	0.0					200	

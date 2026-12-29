@@ -142,6 +142,21 @@ individually in any order; `reproduce_all.py` simply runs them all and checks th
   two samples of a single chemistry would give, and a frequency-blind subset of the observed
   shared size, which is what an arbitrary intersection would carry. Writes
   `vocabulary_null_model.tsv` and `vocabulary_core_rank_profile.tsv`.
+- `vocabulary_size_null.py` - test the remaining explanation for a low Jaccard index, that the
+  two arms simply hold unequal numbers of distinct environments. Draws, for each arm, exactly as
+  many environments as it is observed to hold, from the pooled vocabulary weighted by pooled site
+  frequency. Writes `vocabulary_size_null.tsv`.
+- `external_descriptor_comparison.py` - fit the structural-count baseline on the calibration and
+  apply it, with the addition energy, to the independent peptide-depletion compounds, which is the
+  comparison the within-series cross-validation cannot make. Also resolves that benchmark by
+  reaction family, so the family carrying the released quantitative model can be read on its own.
+  Writes `external_descriptor_comparison.tsv` and `external_descriptor_predictions.tsv`.
+- `dft_reference_check.py` - compare the deposited semiempirical addition energies for the enone
+  family against single-point wB97X-D/6-31+G** energies with Poisson-Boltzmann water on the same
+  geometries, and refit the measured rate constants on both. The reference energies are deposited
+  in `data/dft_reference_energies.tsv`, so the comparison can be re-checked without a licensed
+  quantum-chemistry program; regenerating them needs Jaguar. Writes `dft_reference_check.tsv`
+  and `dft_reference_sites.tsv`.
 - `method_sensitivity.py` - recompute every calibration species under GFN1-xTB, under GBSA water
   in place of ALPB and with no solvation at all, then refit each family with the same estimator
   and the same cross-validation schemes, so the part of the calibration that depends on the

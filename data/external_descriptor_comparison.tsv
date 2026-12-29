@@ -1,0 +1,18 @@
+scope	n	quantity	value	note
+all compounds	13	spearman rho, addition energy	-0.157	negative is the direction a faster predicted reaction requires
+all compounds	13	p value, addition energy	0.609	
+all compounds	13	distinct predicted values, addition energy	13.0	
+all compounds	13	spearman rho, structural counts	-0.387	positive is the direction a faster predicted reaction requires
+all compounds	13	p value, structural counts	0.191	
+all compounds	13	distinct predicted values, structural counts	8.0	
+structural-count tie	3	depletion span across tied compounds, points	97.8	Dimethyl fumarate; Diethyl maleate; Benzyl Cinnamate
+structural-count tie	4	depletion span across tied compounds, points	31.9	Amyl cinnamic aldehyde; Hexyl cinnamic aldehyde; p-Mentha-1,8-dien-7-al; α-Methyl cinnamic aldehyde
+enal	6	spearman rho, addition energy	0.771	
+enal	6	p value, addition energy	0.072	
+enone	4	spearman rho, addition energy	0.4	
+enone	4	p value, addition energy	0.6	
+ester	3	spearman rho, addition energy	-0.866	
+ester	3	p value, addition energy	0.333	
+alpha-alkyl enals removed	10	spearman rho, addition energy	-0.559	the three compounds of the named approach-control failure
+alpha-alkyl enals removed	10	p value, addition energy	0.093	
+alpha-alkyl enals removed	10	spearman rho, structural counts	-0.314	

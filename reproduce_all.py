@@ -53,6 +53,9 @@ STAGES = [
     ("source_provenance_flags.py", "released records whose recorded source is not credible"),
     ("release_resolution.py", "what the released set resolves, and the measurement panel it implies"),
     ("core_null_model.py", "shared core and collection-specific tails against null models"),
+    ("vocabulary_size_null.py", "overlap against a null holding each arm's vocabulary size fixed"),
+    ("external_descriptor_comparison.py", "count baseline and family resolution outside the calibration"),
+    ("dft_reference_check.py", "addition energies against a hybrid density-functional reference"),
 ]
 
 
