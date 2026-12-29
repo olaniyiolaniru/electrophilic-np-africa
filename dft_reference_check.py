@@ -9,10 +9,13 @@ agree on the ordering, and whether recalibrating the measured rate constants on 
 density-functional energies changes the fit the article reports.
 
 The reference energies are deposited in data/dft_reference_energies.tsv so that the comparison can
-be re-checked without a licensed quantum-chemistry program. Regenerating them from scratch needs
-Jaguar; every other step here is offline arithmetic.
+be re-checked without a licensed quantum-chemistry program, and the geometries and keyword blocks
+they came from are in data/dft_inputs/, one file per structure, so the single points can be
+recomputed in Jaguar or translated to another program. Regenerating them from scratch needs a
+quantum-chemistry program; every other step here is offline arithmetic.
 
-Inputs (data/): dft_reference_energies.tsv, calibration_energies.tsv, calibration_complete.tsv
+Inputs (data/): dft_reference_energies.tsv, calibration_energies.tsv, calibration_complete.tsv,
+                dft_inputs/<job>.in (geometries and keywords, read by no script)
 Output (out/):  dft_reference_check.tsv, dft_reference_sites.tsv
 
 Run:  python dft_reference_check.py

@@ -155,8 +155,10 @@ individually in any order; `reproduce_all.py` simply runs them all and checks th
   family against single-point wB97X-D/6-31+G** energies with Poisson-Boltzmann water on the same
   geometries, and refit the measured rate constants on both. The reference energies are deposited
   in `data/dft_reference_energies.tsv`, so the comparison can be re-checked without a licensed
-  quantum-chemistry program; regenerating them needs Jaguar. Writes `dft_reference_check.tsv`
-  and `dft_reference_sites.tsv`.
+  quantum-chemistry program, and the Cartesian geometries and keyword blocks that produced them
+  are in `data/dft_inputs/`, one file per structure, so the single points can be recomputed in
+  Jaguar or translated to another program. Writes `dft_reference_check.tsv` and
+  `dft_reference_sites.tsv`.
 - `method_sensitivity.py` - recompute every calibration species under GFN1-xTB, under GBSA water
   in place of ALPB and with no solvation at all, then refit each family with the same estimator
   and the same cross-validation schemes, so the part of the calibration that depends on the
